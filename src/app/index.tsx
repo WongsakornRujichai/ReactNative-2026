@@ -1,3 +1,4 @@
+
 import { Link } from "expo-router";
 import { ScrollView, StyleSheet, Text, View } from "react-native";
 
@@ -9,6 +10,16 @@ export default function Index() {
         <Link href={"/page2" as any} style={styles.link}>
           <Text style={styles.linkText}>ไปหน้าที่ 2</Text>
         </Link>
+
+        {/* เพิ่มปุ่ม Travel */}
+        <Link href={"/travel" as any} style={styles.link}>
+          <Text style={styles.linkText}>Travel</Text>
+        </Link>
+
+        
+<Link href={"/resort" as any} style={styles.link}>
+  <Text style={styles.linkText}>Resort</Text>
+</Link>
 
         <Text>Edit app/index.tsx to edit this screen. Wongsakorn</Text>
 
