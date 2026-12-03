@@ -11,15 +11,10 @@ export default function Index() {
           <Text style={styles.linkText}>ไปหน้าที่ 2</Text>
         </Link>
 
-        {/* เพิ่มปุ่ม Travel */}
         <Link href={"/travel" as any} style={styles.link}>
           <Text style={styles.linkText}>Travel</Text>
         </Link>
 
-        
-<Link href={"/resort" as any} style={styles.link}>
-  <Text style={styles.linkText}>Resort</Text>
-</Link>
         <Link href={"/resort" as any} style={styles.link}>
           <Text style={styles.linkText}>Resort</Text>
         </Link>
