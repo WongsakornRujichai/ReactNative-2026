@@ -19,9 +19,13 @@ export default function Index() {
           <Text style={styles.linkText}>Resort</Text>
         </Link>
 
-        {/* เพิ่มปุ่ม Health */}
         <Link href={"/health" as any} style={styles.link}>
           <Text style={styles.linkText}>Health</Text>
+        </Link>
+
+        {/* เพิ่มปุ่ม Home */}
+        <Link href={"/home" as any} style={styles.link}>
+          <Text style={styles.linkText}>Home</Text>
         </Link>
 
         <Text>Edit app/index.tsx to edit this screen. Wongsakorn</Text>
